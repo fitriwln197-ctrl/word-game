@@ -26,6 +26,8 @@ const seed = Number(params.get('seed') || '1');
 const game = new FuseGame();
 game.reset(seed);
 bindInput(canvas, game);
+// Test hook: lets a CDP driver inspect state and drive clicks.
+window.__game = game;
 
 const shot = params.get('shot');
 if (shot) {
