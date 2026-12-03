@@ -15,9 +15,9 @@ export function stageShot(name, game) {
     game.fusePair(0);
     game.fusePair(1);
     game.timeLeft = 31;
-    game.score = 640;
+    game.score = 760;
     game.combo = 3;
-    game.message = { text: 'BUTTERFLY!  +260', kind: 'good', t: 0 };
+    game.message = { text: 'BUTTERFLY!  +380', kind: 'good', t: 0 };
     game.selected = [game.tiles.findIndex((t) => t.text === 'RAIN')];
     return { screen: SCREEN_PLAY };
   }
@@ -26,8 +26,8 @@ export function stageShot(name, game) {
     game.fusePair(1);
     const goldenPair = game.round.golden;
     game.fusePair(goldenPair);
-    game.score = 520;
-    game.combo = 2;
+    game.score = 950;
+    game.combo = 3;
     game.timeLeft = 36;
     return { screen: SCREEN_PLAY };
   }
